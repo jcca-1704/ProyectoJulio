@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">CiudadActiva</string>
+    <string name="app_tagline">Urban &amp; Environmental Civic Reporting</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_reports">Reports</string>
+    <string name="nav_guides">Guides</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Statuses -->
+    <string name="status_all">All</string>
+    <string name="status_reported">Reported</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_resolved">Resolved</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_pothole">Pothole</string>
+    <string name="cat_water_leak">Water Leak</string>
+    <string name="cat_street_light">Street Light</string>
+    <string name="cat_waste">Waste</string>
+    <string name="cat_fallen_tree">Fallen Tree</string>
+    <string name="cat_traffic_signal">Traffic Signal</string>
+
+    <!-- Severities -->
+    <string name="sev_low">Low</string>
+    <string name="sev_medium">Medium</string>
+    <string name="sev_high">High</string>
+    <string name="sev_critical">Critical</string>
+
+    <!-- Incidents Feed -->
+    <string name="search_placeholder">Search reports by title or address…</string>
+    <string name="cloud_connected">Cloud API online</string>
+    <string name="offline_mode">Offline Mode (Room cache)</string>
+    <string name="pending_sync_badge">%1$d pending sync</string>
+    <string name="pending_sync_item">Pending Sync</string>
+    <string name="new_report">New Report</string>
+    <string name="refresh">Refresh</string>
+    <string name="empty_reports_title">No reports match your filters</string>
+    <string name="empty_reports_subtitle">Tap + to report an urban or environmental issue.</string>
+    <string name="upvotes_label">%1$d</string>
+    <string name="saved_offline_msg">Saved locally in Room. It will sync once Cloud API is online.</string>
+    <string name="saved_cloud_msg">Report published to Cloud API and queued in RabbitMQ.</string>
+
+    <!-- Weather Banner (Open-Meteo 3rd Party API) -->
+    <string name="weather_title">Live Weather (Open-Meteo API)</string>
+    <string name="weather_cached">Cached in Room</string>
+    <string name="weather_live">Live</string>
+    <string name="weather_wind">Wind: %1$.1f km/h</string>
+    <string name="weather_humidity">Humidity: %1$d%%</string>
+
+    <!-- Create Incident -->
+    <string name="create_report_title">New Civic Report</string>
+    <string name="field_title">Incident title</string>
+    <string name="field_description">Describe what happened</string>
+    <string name="field_address">Street address or landmark</string>
+    <string name="field_reporter">Your name</string>
+    <string name="field_latitude">Latitude</string>
+    <string name="field_longitude">Longitude</string>
+    <string name="field_category">Category</string>
+    <string name="field_severity">Severity</string>
+    <string name="action_geocode">Detect address (Nominatim API)</string>
+    <string name="action_submit_report">Publish Report</string>
+    <string name="validation_required">Please fill in title, description, and address.</string>
+
+    <!-- Incident Detail -->
+    <string name="detail_title">Report Details</string>
+    <string name="detail_reporter">Reported by %1$s</string>
+    <string name="detail_location">Location</string>
+    <string name="detail_description">Description</string>
+    <string name="action_open_maps">Open in Google Maps</string>
+    <string name="action_advance_status">Advance Status</string>
+    <string name="action_confirm_upvote">Confirm Issue (%1$d)</string>
+    <string name="action_delete">Delete Report</string>
+    <string name="back">Back</string>
+
+    <!-- Civic Guides (YouTube 3rd Party API) -->
+    <string name="guides_title">Civic Video Guides</string>
+    <string name="guides_subtitle">Powered by YouTube oEmbed 3rd-Party API (Google)</string>
+    <string name="guides_watch_youtube">Watch on YouTube</string>
+    <string name="guides_api_badge">YouTube API</string>
+    <string name="guides_offline_badge">Fallback</string>
+
+    <!-- Analytics & Queue Events -->
+    <string name="analytics_title">City Dashboard &amp; Queue</string>
+    <string name="metric_total">Total Reports</string>
+    <string name="metric_resolved_rate">Resolution Rate</string>
+    <string name="metric_upvotes">Confirmations</string>
+    <string name="metric_pending">Offline Pending</string>
+    <string name="breakdown_by_category">Reports by Category</string>
+    <string name="queue_section_title">RabbitMQ Event Stream</string>
+    <string name="queue_offline_hint">Start or deploy the Cloud API to stream real-time RabbitMQ consumer events.</string>
+    <string name="queue_empty_hint">No queue events recorded yet. Create or upvote a report to trigger an event.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings &amp; Cloud</string>
+    <string name="settings_language_title">App Language (i18n)</string>
+    <string name="lang_system">System Default</string>
+    <string name="lang_es">Español</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="settings_cloud_title">Cloud REST API &amp; Swagger</string>
+    <string name="settings_api_url_label">API Base URL</string>
+    <string name="action_save_test">Save &amp; Test Connection</string>
+    <string name="action_sync_now">Sync Room Cache Now</string>
+    <string name="action_open_swagger">Open Swagger Docs</string>
+    <string name="health_connected">Connected • DB: %1$s • Broker: %2$s</string>
+    <string name="health_disconnected">Server unreachable (%1$s). Using Room offline cache.</string>
+    <string name="sync_success_msg">Synced with Cloud API (%1$d pending uploaded).</string>
+    <string name="sync_failed_msg">Could not reach Cloud API. Data remains safe in Room.</string>
+    <string name="architecture_card_title">Architecture Stack</string>
+    <string name="architecture_card_body">• 100% Kotlin + Jetpack Compose (Material 3)\n• Screaming Architecture (Entities, Services, Repositories, ViewModels, UI)\n• Room Local Cache + Offline Sync\n• Cloud REST API + Swagger + MongoDB NoSQL + RabbitMQ\n• 3rd-Party APIs: YouTube (Google), Open-Meteo, OSM Nominatim</string>
+</resources>

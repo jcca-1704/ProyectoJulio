@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">CiudadActiva</string>
+    <string name="app_tagline">Signalement Civique Urbain et Environnemental</string>
+
+    <!-- Navigation -->
+    <string name="nav_reports">Rapports</string>
+    <string name="nav_guides">Guides</string>
+    <string name="nav_analytics">Stats</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Statuts -->
+    <string name="status_all">Tous</string>
+    <string name="status_reported">Signalé</string>
+    <string name="status_in_progress">En cours</string>
+    <string name="status_resolved">Résolu</string>
+
+    <!-- Catégories -->
+    <string name="cat_all">Toutes</string>
+    <string name="cat_pothole">Nid-de-poule</string>
+    <string name="cat_water_leak">Fuite d\'eau</string>
+    <string name="cat_street_light">Éclairage public</string>
+    <string name="cat_waste">Déchets</string>
+    <string name="cat_fallen_tree">Arbre tombé</string>
+    <string name="cat_traffic_signal">Feu de circulation</string>
+
+    <!-- Gravités -->
+    <string name="sev_low">Faible</string>
+    <string name="sev_medium">Moyenne</string>
+    <string name="sev_high">Haute</string>
+    <string name="sev_critical">Critique</string>
+
+    <!-- Flux de rapports -->
+    <string name="search_placeholder">Rechercher par titre ou adresse…</string>
+    <string name="cloud_connected">API Cloud en ligne</string>
+    <string name="offline_mode">Mode Hors-ligne (cache Room)</string>
+    <string name="pending_sync_badge">%1$d en attente</string>
+    <string name="pending_sync_item">Sync en attente</string>
+    <string name="new_report">Nouveau Rapport</string>
+    <string name="refresh">Actualiser</string>
+    <string name="empty_reports_title">Aucun rapport trouvé</string>
+    <string name="empty_reports_subtitle">Appuyez sur + pour signaler un problème urbain.</string>
+    <string name="upvotes_label">%1$d</string>
+    <string name="saved_offline_msg">Enregistré dans Room. Synchronisation automatique dès reconnexion.</string>
+    <string name="saved_cloud_msg">Rapport publié sur l\'API Cloud et envoyé dans RabbitMQ.</string>
+
+    <!-- Météo -->
+    <string name="weather_title">Météo en Direct (Open-Meteo API)</string>
+    <string name="weather_cached">Cache Room</string>
+    <string name="weather_live">En direct</string>
+    <string name="weather_wind">Vent : %1$.1f km/h</string>
+    <string name="weather_humidity">Humidité : %1$d%%</string>
+
+    <!-- Créer un rapport -->
+    <string name="create_report_title">Nouveau Signalement Civique</string>
+    <string name="field_title">Titre du signalement</string>
+    <string name="field_description">Décrivez le problème</string>
+    <string name="field_address">Adresse ou repère</string>
+    <string name="field_reporter">Votre nom</string>
+    <string name="field_latitude">Latitude</string>
+    <string name="field_longitude">Longitude</string>
+    <string name="field_category">Catégorie</string>
+    <string name="field_severity">Gravité</string>
+    <string name="action_geocode">Détecter l\'adresse (Nominatim API)</string>
+    <string name="action_submit_report">Publier le Rapport</string>
+    <string name="validation_required">Veuillez renseigner le titre, la description et l\'adresse.</string>
+
+    <!-- Détails -->
+    <string name="detail_title">Détails du Rapport</string>
+    <string name="detail_reporter">Signalé par %1$s</string>
+    <string name="detail_location">Localisation</string>
+    <string name="detail_description">Description</string>
+    <string name="action_open_maps">Ouvrir dans Google Maps</string>
+    <string name="action_advance_status">Avancer le Statut</string>
+    <string name="action_confirm_upvote">Confirmer (%1$d)</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="back">Retour</string>
+
+    <!-- Guides Vidéo -->
+    <string name="guides_title">Guides Civiques Vidéo</string>
+    <string name="guides_subtitle">Propulsé par YouTube oEmbed API (Google)</string>
+    <string name="guides_watch_youtube">Voir sur YouTube</string>
+    <string name="guides_api_badge">YouTube API</string>
+    <string name="guides_offline_badge">Secours</string>
+
+    <!-- Statistiques -->
+    <string name="analytics_title">Tableau de Bord &amp; File</string>
+    <string name="metric_total">Total Rapports</string>
+    <string name="metric_resolved_rate">Taux Résolu</string>
+    <string name="metric_upvotes">Confirmations</string>
+    <string name="metric_pending">Hors-ligne</string>
+    <string name="breakdown_by_category">Par Catégorie</string>
+    <string name="queue_section_title">Flux d\'Événements RabbitMQ</string>
+    <string name="queue_offline_hint">Démarrez l\'API Cloud pour consulter les événements traités par RabbitMQ.</string>
+    <string name="queue_empty_hint">Aucun événement enregistré pour l\'instant.</string>
+
+    <!-- Paramètres -->
+    <string name="settings_title">Paramètres &amp; Cloud</string>
+    <string name="settings_language_title">Langue de l\'application (i18n)</string>
+    <string name="lang_system">Système</string>
+    <string name="lang_es">Español</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="settings_cloud_title">API REST Cloud &amp; Swagger</string>
+    <string name="settings_api_url_label">URL de base de l\'API</string>
+    <string name="action_save_test">Enregistrer et Tester</string>
+    <string name="action_sync_now">Synchroniser le Cache Room</string>
+    <string name="action_open_swagger">Ouvrir Swagger</string>
+    <string name="health_connected">Connecté • BD : %1$s • Broker : %2$s</string>
+    <string name="health_disconnected">Serveur inaccessible (%1$s). Cache Room actif.</string>
+    <string name="sync_success_msg">Synchronisé avec l\'API Cloud (%1$d envoyés).</string>
+    <string name="sync_failed_msg">API Cloud inaccessible. Données conservées dans Room.</string>
+    <string name="architecture_card_title">Architecture Technique</string>
+    <string name="architecture_card_body">• 100% Kotlin + Jetpack Compose (Material 3)\n• Screaming Architecture (Entities, Services, Repositories, ViewModels, UI)\n• Cache Local Room + Sync Hors-ligne\n• API REST Cloud + Swagger + MongoDB NoSQL + RabbitMQ\n• APIs Tierces : YouTube (Google), Open-Meteo, OSM Nominatim</string>
+</resources>

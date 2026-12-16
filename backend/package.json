@@ -1,0 +1,20 @@
+{
+  "name": "ciudadactiva-cloud-api",
+  "version": "1.0.0",
+  "description": "Cloud REST API with Swagger, MongoDB NoSQL, and RabbitMQ Message Queue for CiudadActiva Android App",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
